@@ -1,6 +1,19 @@
 {
   "name": "shareglow-action",
   "private": true,
+  "description": "GitHub Action that fails the pull request when a page is missing Open Graph tags and keeps one preview comment on it.",
+  "keywords": [
+    "github-action",
+    "open-graph",
+    "og-image",
+    "link-preview",
+    "ci"
+  ],
+  "homepage": "https://app.getshareglow.com/docs/github-action",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Brandon-35/shareglow-action"
+  },
   "type": "module",
   "license": "MIT"
 }
